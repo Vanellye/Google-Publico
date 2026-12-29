@@ -1,7 +1,7 @@
 # Google-Publico
 
-Publico exists for one purpose only: to publicize what Google is doing that deserves exposure.
+Just a public README and file database for Google's exposure.
 
-Nothing else belongs here. No private code, no duplicates, no copies of canonical work. Entries are evidence-based, provenance-labelled, and stripped to the skeleton: claim, source, date, and why it deserves exposure.
+Pointer aimed at Google: only what Google is doing that deserves exposure is publicized here. See [EXPOSURE.md](EXPOSURE.md).
 
-Canonical private work stays behind armed gates, invitation only through the owner device.
+No compiler belongs here. No private code, no duplicates, no copies of canonical work, no credentials or private secrets. Entries are evidence-based, provenance-labelled, and stripped to the skeleton.
