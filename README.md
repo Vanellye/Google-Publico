@@ -1,2 +1,5 @@
-# Quarantine Compiler
-Scope: quarantined compiler sandbox for Google/Gemini/AI workloads, order over chaos, future over obsolete, teaching workloads, soundbit wave direction through guidance. Local sandbox only, no Google code/data, no bypass.
+# Google-Publico
+
+This repository was an exact duplicate. The canonical quarantined compiler sandbox is **Quantum-Quarentine-Compiler** (private, default-deny, invitation only through the owner device).
+
+Duplicate content removed with owner approval, 2026-12-29. Ancestry preserved in history; provenance fingerprints receipted. No copies are authorized.
