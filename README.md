@@ -1,5 +1,7 @@
 # Google-Publico
 
-This repository was an exact duplicate. The canonical quarantined compiler sandbox is **Quantum-Quarentine-Compiler** (private, default-deny, invitation only through the owner device).
+Publico exists for one purpose only: to publicize what Google is doing that deserves exposure.
 
-Duplicate content removed with owner approval, 2026-12-29. Ancestry preserved in history; provenance fingerprints receipted. No copies are authorized.
+Nothing else belongs here. No private code, no duplicates, no copies of canonical work. Entries are evidence-based, provenance-labelled, and stripped to the skeleton: claim, source, date, and why it deserves exposure.
+
+Canonical private work stays behind armed gates, invitation only through the owner device.
